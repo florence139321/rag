@@ -76,29 +76,9 @@ kbs_config = {
 
 ### 启动服务
 
-#### 方式一：一键启动脚本
 
 ```bash
 python startup.py
-```
-
-#### 方式二：分步启动
-
-1. 启动 Model Worker（使用本地模型）
-```bash
-cd server/model_workers
-python zhipu.py
-```
-
-2. 启动 API 服务
-```bash
-cd server
-python main.py
-```
-
-3. 访问 Web UI
-```
-http://localhost:8890
 ```
 
 ## 📁 项目结构
